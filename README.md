@@ -79,7 +79,7 @@ docker run -p 8501:8501 --env-file .env rag-app
 | **Task 1** | Similarity search + PCA embedding visualisation |
 | **Task 2** | Add new document + rebuild FAISS index |
 | Tavily | Real-time web search integration |
-| CrewAI | Researcher → Writer → Critic agent pipeline |
+| Multi-Agent | Researcher → Writer → Critic agent pipeline |
 | **Task 3** | Trend Analyst agent (latest AI news) |
 | **Task 4** | Report Generator agent (saves Markdown file) |
 | **Bonus** | FAISS vs Chroma comparison + chunk size experiments |
