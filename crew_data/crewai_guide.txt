@@ -1,0 +1,6 @@
+CrewAI Multi-Agent Framework
+CrewAI orchestrates multiple AI agents that collaborate to complete tasks.
+Each agent has a role, goal, backstory, and set of tools.
+Tasks are assigned to agents with a description and expected output.
+A Crew runs agents sequentially or in parallel to achieve a shared goal.
+CrewAI is ideal for research, writing, reviewing, and report generation.

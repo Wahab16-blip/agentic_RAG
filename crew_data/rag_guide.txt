@@ -1,0 +1,5 @@
+Retrieval-Augmented Generation (RAG)
+RAG enhances LLMs by connecting them to external knowledge sources.
+Steps: load documents, chunk, embed, index with FAISS, retrieve, generate.
+Vector databases like FAISS and Chroma store embeddings for similarity search.
+RAG reduces hallucinations and enables access to private or recent data.

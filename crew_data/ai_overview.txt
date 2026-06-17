@@ -1,0 +1,5 @@
+Artificial Intelligence Overview
+AI refers to the simulation of human intelligence in machines.
+Machine Learning is a subset of AI that enables computers to learn from data.
+Deep Learning uses neural networks with many layers to model complex patterns.
+AI applications include healthcare, finance, transportation, and entertainment.

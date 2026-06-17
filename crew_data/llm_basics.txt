@@ -1,0 +1,6 @@
+Large Language Models (LLMs)
+LLMs are neural networks trained on massive amounts of text data.
+They use the Transformer architecture to understand and generate text.
+Popular LLMs include GPT-4, Claude, LLaMA, Gemini, and Mistral.
+LLMs hallucinate because they predict likely text rather than truthful text.
+RAG (Retrieval-Augmented Generation) helps reduce hallucinations.

@@ -1,0 +1,24 @@
+Future Trends in AI (2024-2030)
+================================
+
+Multimodal AI
+--------------
+Next-generation models process text, images, audio, and video together.
+Models like GPT-4o and Gemini Ultra can see, hear, and respond across modalities.
+
+AI Agents and Automation
+-------------------------
+Autonomous agents that browse the web, write code, and manage files are becoming
+mainstream. Frameworks like CrewAI, AutoGen, and LangGraph enable multi-agent
+pipelines for complex, multi-step tasks.
+
+On-Device AI
+-------------
+Smaller efficient models are being deployed on smartphones and edge devices.
+Apple Intelligence, Gemini Nano, and Phi-3-mini run entirely on-device,
+preserving privacy and enabling offline AI capabilities.
+
+Open Source vs Closed Source
+------------------------------
+Open-source models (LLaMA, Mistral, Phi) are closing the gap with closed models.
+This democratises AI but also raises dual-use safety concerns.
